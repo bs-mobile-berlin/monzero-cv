@@ -1,0 +1,29 @@
+# Archives and backups
+*.zip
+*.tar
+*.tar.gz
+*backup*
+*.bak
+*.old
+
+# Secrets — never commit
+.env
+.env.*
+*.key
+*.pem
+*token*
+*secret*
+credentials*
+
+# System / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
+
+# Local tooling
+node_modules/
+.wrangler/
