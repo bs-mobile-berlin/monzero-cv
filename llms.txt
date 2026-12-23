@@ -1,0 +1,38 @@
+# Monzero (XMZ) community site
+
+> Independent community site about Monzero (XMZ), a proof-of-work privacy coin with its own blockchain, mined on ordinary CPUs with RandomX. It has a free browser game, Block Rush, and plain guides to mining, wallets and trading. The project's own site is https://monzero.org/.
+
+Key facts, checked on 23 December 2026 against monzero.org and pool.monzero.org:
+
+- Monzero (ticker XMZ) is not Monero (XMR). It is built from the Monero codebase but has its own chain, addresses, ports and emission.
+- Genesis block: 25 August 2026. Block time target: 120 seconds. Algorithm: RandomX (rx/0).
+- Emission: 100 million XMZ in the primary phase, then 3.26 XMZ per block for ever. There is no maximum supply.
+- No premine, ICO or developer fee. The founder's machines mined most of the early blocks; the holdings are disclosed at https://monzero.org/founder/.
+- The software and the DEX swap contracts have not had an independent security audit.
+- Nobody legitimate will ever ask for your 25-word seed.
+
+## Guides
+
+- [What is Monzero (XMZ)?](https://www.monzero.cv/what-is-xmz): the coin, its emission, privacy and founder disclosure
+- [XMZ vs Monero](https://www.monzero.cv/xmz-vs-monero): what the two coins share and where they differ
+- [How to mine XMZ](https://www.monzero.cv/mining): XMRig commands, pool ports, solo mining and costs
+- [XMZ wallets](https://www.monzero.cv/wallets): web, Linux, Windows, Android and Mac options, and seed safety
+- [Where XMZ trades](https://www.monzero.cv/trade): atomic swaps, NoirTrade, the NonKYC campaign and the risks
+- [FAQ](https://www.monzero.cv/faq): short answers to common questions
+- [Links](https://www.monzero.cv/links): Monzero Goals AI guide (referral link), monzero.org and related addresses
+
+## Game
+
+- [Block Rush](https://www.monzero.cv/): free browser mini-game with live network data, no bets, deposits or paid items
+
+## Optional
+
+- [All guides in one text file](https://www.monzero.cv/llms-full.txt): the full text of the pages above
+
+## News
+
+- [News](https://www.monzero.cv/news): plain-words pieces, each fact sourced and dated
+- [Monzero network numbers, 23 December 2026: a small network, in plain figures](https://www.monzero.cv/news/monzero-network-numbers-23-december-2026)
+- [Never reuse your Monero seed for Monzero: one phrase, the same keys](https://www.monzero.cv/news/never-reuse-monero-seed-for-monzero)
+- [Mining Monzero on a phone or laptop: the honest arithmetic](https://www.monzero.cv/news/mining-monzero-phone-laptop-what-you-get)
+- [RSS feed](https://www.monzero.cv/news/feed.xml)

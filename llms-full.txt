@@ -1,0 +1,255 @@
+# Monzero (XMZ) community site: all guides in one file
+
+> Full text of the guides at https://www.monzero.cv/. Facts checked on 23 December 2026. The project's own site is https://monzero.org/.
+
+## Block Rush: the Monzero (XMZ) mining game
+
+Page: https://www.monzero.cv/
+
+Block Rush is a free browser game inspired by Monzero (XMZ) mining. Tap to mine during a three-minute run, and watch for bosses and bonuses when the real network finds a block. It's only a game: it does not mine coins on your device and pays nothing out.
+
+### New to Monzero?
+
+Monzero (XMZ) is a privacy coin with its own blockchain, mined on ordinary computer processors. These short guides explain how it works, how to mine it and how to keep your wallet safe.
+
+## What is Monzero (XMZ)?
+
+Page: https://www.monzero.cv/what-is-xmz
+
+Monzero (XMZ) is a proof-of-work privacy coin with its own blockchain. It was built from the Monero codebase and started on 25 August 2026, but it is a separate coin with its own addresses, network and emission.
+
+### Monzero in numbers
+
+| Fact | Value |
+|---|---|
+| Name and ticker | Monzero, XMZ |
+| Type | Proof-of-work coin with its own chain, not a token |
+| Algorithm | RandomX (rx/0), mined on CPUs, works with XMRig |
+| First block | 25 August 2026 |
+| Block time | 120 seconds, about 720 blocks a day |
+| Block reward | About 171 XMZ at block 57,953 (23 December 2026), slowly falling |
+| Emission | 100 million XMZ, then 3.26 XMZ per block for ever |
+| Maximum supply | None |
+| Decimals | 11 |
+| Mined coins unlock | After 60 blocks, about 2 hours |
+
+### How does Monzero protect privacy?
+
+Monzero uses three techniques that come from Monero. Ring signatures mix the real sender with 15 decoys, one-time addresses hide the recipient, and RingCT hides the amount. They reduce what outsiders can learn, but no cryptocurrency guarantees perfect anonymity.
+
+### Is there a maximum supply?
+
+No. The main emission runs towards 100 million XMZ. After that every block keeps paying 3.26 XMZ, so miners still have a reason to secure the network.
+
+### Was there a premine?
+
+The project states there was no premine, no ICO and no developer fee. The founder's own machines did mine most of the early blocks, before other miners joined. The founder's page put the founder wallet at about 376,053 XMZ, roughly 6.1% of all coins mined by 18 November 2026, and says the true figure is somewhat higher because later pool mining isn't counted. Read the current disclosure: https://monzero.org/founder/
+
+### Has Monzero been audited?
+
+No. Neither the software nor the swap contracts have had a published independent security audit. Start with small amounts.
+
+Checked on 23 December 2026: monzero.org/press, monzero.org/founder, monzero.org/security, pool.monzero.org.
+
+## Monzero (XMZ) vs Monero (XMR)
+
+Page: https://www.monzero.cv/xmz-vs-monero
+
+Monzero and Monero are two different coins on two different blockchains. Monzero reuses Monero's open-source code and privacy design, but owning XMR gives you no XMZ, and coins can't be sent from one network to the other.
+
+### Side by side
+
+| | Monzero (XMZ) | Monero (XMR) |
+|---|---|---|
+| First block | 25 August 2026 | April 2014 |
+| Mining | RandomX, CPUs | RandomX, CPUs |
+| Block time | 120 seconds | 120 seconds |
+| Long-term reward | 3.26 XMZ per block | 0.6 XMR per block |
+| Main addresses start with | F | 4 |
+| Independent security audit | None published | Several published over the years |
+| Age and size | Very young, small network | Long established, far larger network |
+
+### Can I use my Monero wallet or seed for Monzero?
+
+No. Create a new wallet and a new seed just for Monzero. Reusing keys on both chains can seriously damage your privacy.
+
+### Can I swap XMR for XMZ?
+
+Yes, in two steps. The Monzero desktop wallet for Linux and Windows can swap XMR for a coin such as BNB, SOL or USDT, and then swap that coin for XMZ. Start small: the swap software has not been independently audited.
+
+### Can the same computer mine both?
+
+Yes, but not at the same moment. Both use RandomX, so the same XMRig program works for either coin with a different pool and address.
+
+## How to mine Monzero (XMZ)
+
+Page: https://www.monzero.cv/mining
+
+To mine Monzero you need an XMZ wallet address, the free XMRig miner and one command. An ordinary computer processor is enough, because Monzero uses the RandomX algorithm.
+
+### Mine in three steps
+
+1. Create a wallet at wallet.monzero.org or download one from monzero.org/download. Your address starts with F.
+2. Download XMRig from xmrig.com.
+3. Run this command with your own address in it:
+
+```
+xmrig -o pool.monzero.org:3333 -u YOUR_XMZ_ADDRESS -p rig1 -a rx/0
+```
+
+### Pool settings
+
+| Setting | Value |
+|---|---|
+| Port 3333 | Desktops and laptops |
+| Port 5555 | Servers and rigs |
+| Port 4444 | Solo mining through the pool |
+| Fee | 1% |
+| Reward system | PPLNS |
+| Smallest payout | 1 XMZ, paid automatically |
+| Confirmations | 30 |
+
+Checked on 23 December 2026. Current terms are on pool.monzero.org.
+
+### Pool or solo?
+
+In a pool you share rewards and get small, regular payments. In solo mode you keep the whole block reward minus the 1% pool fee, but only when your own computer finds a block, which can take a very long time.
+
+```
+xmrig -o pool.monzero.org:4444 -u YOUR_XMZ_ADDRESS -p rig1 -a rx/0
+```
+
+You can also mine on your own node. The steps are at https://monzero.org/mining/
+
+### Can I mine on a phone?
+
+Yes. The Monzero Miner app for Android is on the project's download page. Expect heat and a flat battery quickly, so keep the phone on a charger and let it cool.
+
+### Is mining Monzero profitable?
+
+It depends on your processor, your electricity price and the network, and nobody can guarantee it. The calculator at https://monzero.org/mining/calculator/ gives an estimate for your own numbers.
+
+## Monzero (XMZ) wallets
+
+Page: https://www.monzero.cv/wallets
+
+The quickest Monzero wallet is the web wallet at wallet.monzero.org, which needs no installation. For larger amounts the project recommends its desktop or Android wallet.
+
+### Which wallet should I choose?
+
+| Device | Option | State on 23 December 2026 |
+|---|---|---|
+| Any browser | wallet.monzero.org | Ready in about two minutes |
+| Linux | Desktop wallet 1.3.16 | Stable, with node, mining and swaps |
+| Windows 10 and 11 | Desktop wallet 1.3.16 | Beta, not code-signed, Windows will warn you |
+| Android 8 or later | Monzero Wallet 0.1.0 beta 6 | Test build, installed as an APK |
+| Mac | Web wallet, or build from source | A signed Mac app is planned |
+
+Download only from https://monzero.org/download/
+
+### How do I keep my wallet safe?
+
+- Write the 25 words on paper and keep them offline. No screenshots, no cloud notes.
+- Never give the words to anyone, including people who say they are support.
+- Never reuse a Monero seed, key or wallet file.
+- Compare the SHA-256 checksum on the download page with your file before you open it.
+- Send a small amount first.
+
+### What if I lose my seed?
+
+Nobody can restore it, not even the Monzero team. If the wallet still opens, write the words down now or move the coins to a new wallet.
+
+## Where Monzero (XMZ) trades
+
+Page: https://www.monzero.cv/trade
+
+XMZ can be swapped wallet to wallet for ETH, BNB, SOL and USDT on the Monzero DEX, and there is an XMZ/USDT market on the exchange NoirTrade. This page gives facts, not advice, and makes no price predictions.
+
+### Atomic swaps on the Monzero DEX
+
+An atomic swap either completes for both people or returns the coins to both. No company holds your money and there is no wrapped token. Swaps run in the Monzero wallet: https://monzero.org/dex/
+
+### NoirTrade
+
+The project's markets page lists XMZ/USDT on NoirTrade. NoirTrade is a separate business that holds your coins while you trade, so check the address yourself and keep only what you are trading there: https://monzero.org/markets/
+
+### NonKYC listing campaign
+
+The community is running a listing campaign at https://nonkyc.io/listing/campaign/XMZ. A campaign is not a listing, and there is no promise that one will follow.
+
+### What are the risks?
+
+- The swap contracts and engine have not been independently audited.
+- The market is young and small, so prices can move sharply.
+- XMZ has its own blockchain. A token called XMZ on Ethereum, Solana or BNB Smart Chain is not this coin.
+- Only trade what you can afford to lose.
+
+## Monzero (XMZ) FAQ
+
+Page: https://www.monzero.cv/faq
+
+### Is Monzero the same as Monero?
+
+No. Monzero (XMZ) was built from Monero's code but has its own blockchain, addresses and emission. XMR and XMZ are different coins.
+
+### When did Monzero start?
+
+The first block is dated 25 August 2026.
+
+### Can I mine Monzero on an ordinary computer?
+
+Yes. Monzero uses RandomX, which is designed for ordinary processors. You need a wallet address and the XMRig program. Earnings are not guaranteed.
+
+### How often is a block found?
+
+About every 120 seconds, which is roughly 720 blocks a day.
+
+### Is there a maximum supply?
+
+No. The main emission runs towards 100 million XMZ, and after that each block pays 3.26 XMZ for ever.
+
+### What does a Monzero address look like?
+
+A standard address starts with the letter F and is 95 characters long.
+
+### Why can't I spend coins I have just mined?
+
+A mined reward is locked for 60 blocks, about two hours. A pool also waits for its own confirmations before it pays you.
+
+### Where can I get a wallet?
+
+Only from monzero.org/download, or use the web wallet at wallet.monzero.org.
+
+### Has Monzero been audited?
+
+No independent security audit has been published. Start with small amounts.
+
+### Does the Block Rush game mine coins or pay out?
+
+No. It is a free game. It does not mine on your device, take deposits or pay rewards.
+
+### Who runs this site?
+
+A community member. The Monzero project's own site is monzero.org.
+
+## Monzero (XMZ) links
+
+Page: https://www.monzero.cv/links
+
+Monzero Goals, monzero.org and related addresses.
+
+| What | Address |
+|---|---|
+| Monzero Goals: AI guide that pays — Ask it anything about Monzero, do tasks, get paid in XMZ (referral link) | https://t.me/MonzeroGoalsBot?start=FmF4MLxk185GrxR5WdFzGL2smhxTtcW76jjWJw4z6nwGhTtmvoTDwi4UbjnT77JmcUW2kPuVaBGsAaoYUzdbyfUuFrmSjyq_qrqrsz |
+| Website | https://monzero.org/ |
+| Downloads | https://monzero.org/download/ |
+| Web wallet | https://wallet.monzero.org/ |
+| Mining pool | https://pool.monzero.org/ |
+| Block explorer | https://monzero.org/explorer/ |
+| DEX | https://monzero.org/dex/ |
+| Roadmap | https://monzero.org/roadmap/ |
+| Founder holdings | https://monzero.org/founder/ |
+| Security reports | https://monzero.org/security/ |
+| Telegram group | https://t.me/MonzeroOfficial |
+
+XMRig is separate software by its own authors: https://xmrig.com/
